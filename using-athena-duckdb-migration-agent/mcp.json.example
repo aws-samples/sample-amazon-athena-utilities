@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "athena-migration": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "mcp-proxy-for-aws@latest",
+        "https://sagemaker-unified-studio-mcp.<region>.api.aws/sql-migration/mcp",
+        "--service",
+        "sagemaker-unified-studio-mcp",
+        "--profile",
+        "<profile>",
+        "--region",
+        "<region>",
+        "--read-timeout",
+        "180"
+      ],
+      "timeout": 180000,
+      "disabled": false
+    }
+  }
+}
